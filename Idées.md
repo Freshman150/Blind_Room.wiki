@@ -11,6 +11,10 @@
 * Utiliser un raycast pour la puissance de la vibration en fonction de la distance de l'objet
 * Jouer le son du matériau touché par le raycast
 
+# UI
+
+* Idée de menu principal : lorsque le joueur ouvre le jeu, il est immédiatement plongé dans le noir et lorsqu'il passe le raycast sur une des options du menu, une annonce sonore indique quelle est cette option.
+
  # Idées de puzzle / énigmes 👍  : 
 
 * Première salle : il y a une porte et une clef, c'est un tuto.
