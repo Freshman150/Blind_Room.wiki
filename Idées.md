@@ -13,7 +13,7 @@
 
 # UI
 
-* Idée de menu principal : lorsque le joueur ouvre le jeu, il est immédiatement plongé dans le noir et lorsqu'il passe le raycast sur une des options du menu, une annonce sonore indique quelle est cette option.
+* Idée de menu principal : lorsque le joueur ouvre le jeu, il est immédiatement plongé dans le noir et lorsqu'il passe le raycast sur une des options du menu, une annonce sonore indique quelle est cette option. (idée ++ : le joueur possede le raycast sur son casque l'obligeant a se tourner pour selectionner une option)
 * Afficher des sous-titres pour les voix et les sons.
 * Afficher un chronomètre pour mesurer le temps mis par le joueur à s'échapper.
 
