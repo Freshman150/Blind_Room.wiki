@@ -11,6 +11,7 @@
 * Utiliser un raycast pour la puissance de la vibration en fonction de la distance de l'objet
 * Jouer le son du matériau touché par le raycast
 
-idée de puzzle 👍  : 
-* premiere salle : y'a une porte et une clef, c'est un tuto
-* faire un terminal, et chaque bouton fait un bruit different, repeter une suite de chiffre (potentiellement mettre les son pour chaque bouton)
+ # Idées de puzzle / énigmes 👍  : 
+
+* Première salle : il y a une porte et une clef, c'est un tuto.
+* Faire un terminal, et chaque bouton fait un bruit différent, répéter une suite de chiffre (potentiellement mettre les son pour chaque bouton)
