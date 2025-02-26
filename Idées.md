@@ -27,6 +27,7 @@
 * Faire un labyrinthe
 * Screamer (+ le narrateur nargue le joueur)
 * Papiers qui racontent l'histoire du héros
+* Dans le labyrinthe, le narrateur dit au joueur "Tiens une minimap !", sauf qu'il a oublié qu'on était aveugle, "Vas à gauche" pour tomber dans un cul-de-sac.
 
 # Narration / Scénario
 
