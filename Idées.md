@@ -5,6 +5,7 @@
 # Spatialisation sonore
 
 * Utiliser la spatialisation du son pour repérer un objet dans l'espace. Si la spatialisation n'est pas assez forte, on utilise la fréquence d'émission du son pour repérer l'objet dans l'espace : s'il est en face de nous, le son est plus grave.
+* Quand un objet est visible, il transmet un son au joueur.
 
 # Interactions
 
