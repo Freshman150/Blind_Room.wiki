@@ -29,6 +29,8 @@
 
 * Première salle : il y a une porte et une clef, c'est un tuto.
 * Faire un terminal, et chaque bouton fait un bruit différent, répéter une suite de chiffre (potentiellement mettre les son pour chaque bouton).
+* Faire un labyrinthe
+* Screamer (+ le narrateur nargue le joueur)
 
 # Narration / Scénario
 
