@@ -13,6 +13,7 @@
 ## Haptique
 
 * Utiliser un raycast pour la puissance de la vibration en fonction de la distance de l'objet.
+* À une certaine distance de la clé, les mains commencent à vibrer
 
 # UI
 
