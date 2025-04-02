@@ -12,13 +12,17 @@
 
 ## Haptique
 
-* le raycast de la manette droite devient un lidar qui scanne devant nous pour avoir la topologie de la piece / des objets ( 6eme sens du joueur)
+* le raycast de la manette droite devient un lidar qui scanne devant nous pour avoir la topologie de la piece / des objets ( 6eme sens du joueur) ( si possible, changer la couleur des objets interessant)
 * le raycast de la manette gauche nous donne la profondeur avec la puissance de la vibration ( simule une canne )
 * À une certaine distance d'un objet / mur, les mains commencent à vibrer ( la puissance est en lien avec la proximité)
 
 ## visuel 
 
 * quand la main traverse un objet, elle devient rouge 
+
+## Grab des objets
+
+* pour interagir avec un objet ( clé, porte, autre) il faut le grab 
 
 # UI
 
